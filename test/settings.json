@@ -1,0 +1,10 @@
+{
+    "theme": "Dark",
+    "verbose": "Hidden",
+    "distance_scale": 10.0,
+    "sensor_height": 24.0,
+    "sensor_width": 36.0,
+    "focal_length": 25.0,
+    "model_plant_path": "Plant/weights/best.pt",
+    "model_leaf_path": "Leaf/weights/best.pt"
+}
